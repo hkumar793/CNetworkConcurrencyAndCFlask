@@ -1,0 +1,36 @@
+==== Benchmarking for Duration: 15 threads ====
+Concurrency: 2, Requests per second: 15250.88
+Concurrency: 4, Requests per second: 18934.37
+Concurrency: 6, Requests per second: 14584.06
+Concurrency: 8, Requests per second: 20066.62
+Concurrency: 10, Requests per second: 18917.18
+Concurrency: 12, Requests per second: 20921.38
+Concurrency: 14, Requests per second: 21562.88
+Concurrency: 16, Requests per second: 22575.40
+Concurrency: 18, Requests per second: 21746.69
+Concurrency: 20, Requests per second: 21239.54
+
+==== Benchmarking for Duration: 17 threads ====
+Concurrency: 2, Requests per second: 15557.91
+Concurrency: 4, Requests per second: 23644.02
+Concurrency: 6, Requests per second: 20513.66
+Concurrency: 8, Requests per second: 20759.81
+Concurrency: 10, Requests per second: 20069.84
+Concurrency: 12, Requests per second: 21012.82
+Concurrency: 14, Requests per second: 22270.72
+Concurrency: 16, Requests per second: 21346.54
+Concurrency: 18, Requests per second: 21973.19
+Concurrency: 20, Requests per second: 22360.36
+
+==== Benchmarking for Duration: 20 threads ====
+Concurrency: 2, Requests per second: 12430.39
+Concurrency: 4, Requests per second: 21699.51
+Concurrency: 6, Requests per second: 19847.57
+Concurrency: 8, Requests per second: 22154.28
+Concurrency: 10, Requests per second: 21548.01
+Concurrency: 12, Requests per second: 22248.92
+Concurrency: 14, Requests per second: 21692.92
+Concurrency: 16, Requests per second: 19352.84
+Concurrency: 18, Requests per second: 21235.93
+Concurrency: 20, Requests per second: 23349.21
+
